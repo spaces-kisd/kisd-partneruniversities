@@ -22,13 +22,13 @@ class MapPostType {
 		 * Post Type: Solutions.
 		 */
 		$labels = array(
-			'name'          => __( 'Solutions', 'blankslate' ),
-			'singular_name' => __( 'Solution', 'blankslate' ),
-			'all_items'     => __( 'All Solutions', 'blankslate' ),
+			'name'          => __( 'Solutions', 'kisd-partneruniversities' ),
+			'singular_name' => __( 'Solution', 'kisd-partneruniversities' ),
+			'all_items'     => __( 'All Solutions', 'kisd-partneruniversities' ),
 		);
 
 		$args = array(
-			'label'                 => __( 'Solutions', 'blankslate' ),
+			'label'                 => __( 'Solutions', 'kisd-partneruniversities' ),
 			'labels'                => $labels,
 			'description'           => 'Lösungen für Plastikdinge',
 			'public'                => true,
@@ -63,13 +63,13 @@ class MapPostType {
 		 * Post Type: Solutions.
 		 */
 		$labels = array(
-			'name'          => __( 'Solutions', 'blankslate' ),
-			'singular_name' => __( 'Solution', 'blankslate' ),
-			'all_items'     => __( 'All Solutions', 'blankslate' ),
+			'name'          => __( 'Solutions', 'kisd-partneruniversities' ),
+			'singular_name' => __( 'Solution', 'kisd-partneruniversities' ),
+			'all_items'     => __( 'All Solutions', 'kisd-partneruniversities' ),
 		);
 
 		$args = array(
-			'label'                 => __( 'Solutions', 'blankslate' ),
+			'label'                 => __( 'Solutions', 'kisd-partneruniversities' ),
 			'labels'                => $labels,
 			'description'           => 'Lösungen für Plastikdinge',
 			'public'                => true,
@@ -105,12 +105,12 @@ class MapPostType {
 		 */
 
 		$labels = array(
-			'name'          => __( 'Solution Categories', 'blankslate' ),
-			'singular_name' => __( 'Solution Category', 'blankslate' ),
+			'name'          => __( 'Solution Categories', 'kisd-partneruniversities' ),
+			'singular_name' => __( 'Solution Category', 'kisd-partneruniversities' ),
 		);
 
 		$args = array(
-			'label'                 => __( 'Solution Categories', 'blankslate' ),
+			'label'                 => __( 'Solution Categories', 'kisd-partneruniversities' ),
 			'labels'                => $labels,
 			'public'                => true,
 			'publicly_queryable'    => true,
@@ -141,12 +141,12 @@ class MapPostType {
 		 */
 
 		$labels = array(
-			'name'          => __( 'Solution Categories', 'blankslate' ),
-			'singular_name' => __( 'Solution Category', 'blankslate' ),
+			'name'          => __( 'Solution Categories', 'kisd-partneruniversities' ),
+			'singular_name' => __( 'Solution Category', 'kisd-partneruniversities' ),
 		);
 
 		$args = array(
-			'label'                 => __( 'Solution Categories', 'blankslate' ),
+			'label'                 => __( 'Solution Categories', 'kisd-partneruniversities' ),
 			'labels'                => $labels,
 			'public'                => true,
 			'publicly_queryable'    => true,

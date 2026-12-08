@@ -72,7 +72,7 @@ class HandleMapbox {
 
 		add_settings_field(
 			'mapbox_api_key',
-			'<label for="mapbox_api_key">' . __( 'Mapbox Settings & API Key', 'blankslate' ) . '</label>',
+			'<label for="mapbox_api_key">' . __( 'Mapbox Settings & API Key', 'kisd-partneruniversities' ) . '</label>',
 			array( $this, 'fields_html' ),
 			'general'
 		);
@@ -107,7 +107,8 @@ class HandleMapbox {
 		);
 
 		$description = esc_html__(
-			'Add a JSON string with following keys: accessToken(necesary), container, style, center, zoom.'
+			'Add a JSON string with following keys: accessToken(necesary), container, style, center, zoom.',
+			'kisd-partneruniversities'
 		);
 
 		echo "
@@ -131,7 +132,7 @@ class HandleMapbox {
 	 * @return void
 	 */
 	public function notice_add_api_key() {
-		$msg = esc_html( __( 'Please set an Acess Token for Mapbox (In Settings->General)', 'blankslate' ) );
+		$msg = esc_html( __( 'Please set an Acess Token for Mapbox (In Settings->General)', 'kisd-partneruniversities' ) );
 		echo "
 			<div class='notice notice-warning is-dismissible'>
 				<p>$msg</p>

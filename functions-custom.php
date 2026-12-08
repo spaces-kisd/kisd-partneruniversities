@@ -42,7 +42,7 @@ $my_acf = new HandleAcf($fields );
 if ( function_exists( 'acf_add_local_field_group' ) ) {
 	require_once 'includes/add_custom_fields.php';
 } else {
-	error_log( esc_html__( 'Make sure the Plugin "Advanced Custom Fields" is installed.' ) );
+	error_log( esc_html__( 'Make sure the Plugin "Advanced Custom Fields" is installed.', 'kisd-partneruniversities' ) );
 }
 
 $my_mapbox      = new HandleMapbox();
@@ -350,7 +350,7 @@ function kpu_get_frontpage( $request ) {
 
 register_nav_menus(
 	array(
-		'footer' => __( 'Footer', 'blankslate' ),
+		'footer' => __( 'Footer', 'kisd-partneruniversities' ),
 	)
 );
 

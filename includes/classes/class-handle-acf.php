@@ -82,7 +82,7 @@ class HandleAcf {
 
 		add_settings_field(
 			'google_api_key',
-			'<label for="google_api_key">' . __( 'ACF - Google Maps API Key', 'blankslate' ) . '</label>',
+			'<label for="google_api_key">' . __( 'ACF - Google Maps API Key', 'kisd-partneruniversities' ) . '</label>',
 			array( $this, 'fields_html' ),
 			'general'
 		);
@@ -132,7 +132,7 @@ class HandleAcf {
 	 * @return void
 	 */
 	public function notice_add_api_key() {
-		$msg = esc_html( __( 'Please set an API-Key for ACF (In Settings->General)', 'blankslate' ) );
+		$msg = esc_html( __( 'Please set an API-Key for ACF (In Settings->General)', 'kisd-partneruniversities' ) );
 		echo "
 			<div class='notice notice-warning is-dismissible'>
 				<p>$msg</p>
