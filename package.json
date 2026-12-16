@@ -55,5 +55,11 @@
   },
   "browserslist": [
     "last 2 years"
-  ]
+  ],
+  "overrides": {
+    "websocket-driver": "^0.8.3",
+    "cross-spawn": "^7.0.6",
+    "postcss": "^8.5.23",
+    "serialize-javascript": "^7.1.3"
+  }
 }
