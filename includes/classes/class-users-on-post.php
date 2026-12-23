@@ -23,7 +23,7 @@ class Users_On_Post {
 		$post_id = isset( $_GET['post_id'] ) ? absint( $_GET['post_id'] ) : 0;
 		$user_id = isset( $_GET['user_id'] ) ? absint( $_GET['user_id'] ) : 0;
 
-		if ( ! $post_id ) {
+		if ( ! self::is_visible_solution( $post_id ) ) {
 			wp_send_json_error( 'Invalid post ID.' );
 		}
 
@@ -52,6 +52,17 @@ class Users_On_Post {
 			default:
 				wp_send_json_error( 'Invalid task.' );
 		}
+	}
+
+	/**
+	 * Only solutions carry students, and those of a draft or private one are for its readers.
+	 *
+	 * @param int $post_id Post id from the request.
+	 * @return bool
+	 */
+	private static function is_visible_solution( int $post_id ): bool {
+		return 'solution' === get_post_type( $post_id )
+			&& ( is_post_publicly_viewable( $post_id ) || current_user_can( 'read_post', $post_id ) );
 	}
 
 	private static function get_all_users( int $post_id ): array {
