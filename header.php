@@ -5,11 +5,11 @@
 <head>
 	<?php
 	global $wp;
-	$abs_url = home_url( $wp->request );
+	$abs_url = esc_url( home_url( $wp->request ) );
 
-	$blog_description = htmlspecialchars( get_bloginfo( 'description' ), ENT_COMPAT, 'UTF-8', false );
-	$blog_name        = htmlspecialchars( get_bloginfo( 'blogname' ), ENT_COMPAT, 'UTF-8', false );
-	$current_site_title            = htmlspecialchars( get_the_title(), ENT_COMPAT, 'UTF-8', false );
+	$blog_description = esc_attr( get_bloginfo( 'description' ) );
+	$blog_name        = esc_attr( get_bloginfo( 'blogname' ) );
+	$current_site_title            = esc_attr( get_the_title() );
 
 	echo "
 		<title>$blog_name - $blog_description</title>
@@ -20,9 +20,6 @@
 		<meta property='og:url' content='$abs_url'>
 		<meta property='og:type' content='website'>
 		<meta name='twitter:card' content='summary_large_image'>
-
-		<!-- Script for polyfilling Promises on IE9 and 10 -->
-		<script src='https://cdn.polyfill.io/v2/polyfill.min.js'></script>
 	";
 
 	$url = ( 'home' == $wp->request ) ? site_url() : site_url( $wp->request );
